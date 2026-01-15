@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.65),
+      rgba(0, 0, 0, 0.65)
+    ),
+    url("/temp_image_400DA92F-CB9C-45C6-A55F-D93F616E1844.webp") center/cover no-repeat;
+  color:white;
+}
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 60px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: orangered;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color:orangered;
+}
+
+
+.hero-content {
+  max-width: 700px;
+  padding: 80px 60px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.orange {
+  color: rgb(255, 115, 0);
+}
+
+.hero-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color:white;
+}
+
+
+.btn {
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.btn-green {
+  background: rgb(0, 183, 255);
+  color:white;
+}
+
+.btn-orange {
+  background: orange;
+  color:white;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+
+@media (max-width: 900px) {
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .navbar {
+    padding: 20px;
+  }
+
+  .hero-content {
+    padding: 60px 20px;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    width: 200px;
+  }
+
+}
+
+@media (max-width: 500px) {
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 150px;
+  }
+  .navbar{
+    padding: 15px;
+  }
+  .hero-buttons {
+    padding: 10px;
+    font-size: 14px;
+  }
+  .nav-links {
+    display: block;
+        
+
+  }
+}
+
+@media(max-width:300px) {
+  .hero-content h1 {
+    font-size: 24px;
+  }
+  .hero-content p {
+    font-size: 14px;
+  }
+.navbar{
+    padding: 10px;
+    display: inline-block;
+}
+.nav-links {
+    font-size: 10px;
+    
+
+}
+.logo:hover{
+    color: darkkhaki;
+    
+}
+.hero-content {
+    padding: 40px 10px;
+  }
+  .hero-buttons a{
+    padding: 8px;
+    font-size: 12px;
+  }
+  .hero-buttons {
+    width: 100px;
+  }
+}
